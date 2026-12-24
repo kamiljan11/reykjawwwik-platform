@@ -38,7 +38,7 @@ content; the npm-based steps (lint/typecheck/test/build) no-op here (`if: hashFi
 because there's no application code in this repo to run them on.
 
 ## Source
-Application source: [`spirit-way-bloom`](https://github.com/kamiljan11/spirit-way-bloom) — proprietary and private (verified: returns 404 unauthenticated). Live at [reykjawwwik.is](https://reykjawwwik.is). Selected client builds: [cars.reykjawwwik.is](https://cars.reykjawwwik.is) · [tours.reykjawwwik.is](https://tours.reykjawwwik.is) · [beauty.reykjawwwik.is](https://beauty.reykjawwwik.is)
+The application source is private. Live at [reykjawwwik.is](https://reykjawwwik.is). Selected client builds: [cars.reykjawwwik.is](https://cars.reykjawwwik.is) · [tours.reykjawwwik.is](https://tours.reykjawwwik.is) · [beauty.reykjawwwik.is](https://beauty.reykjawwwik.is)
 
 ## Licence
 
